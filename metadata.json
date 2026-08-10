@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Gym - Gestão & Treino",
+  "description": "Sistema completo de gestão de academia com controle de check-in via QR Code, fichas de treino com temporizador, notificações automáticas de pagamento, painel de métricas para instrutores e loja integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
